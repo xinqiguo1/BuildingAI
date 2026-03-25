@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude update:*)",
+      "Bash(git checkout:*)",
+      "Bash(where pnpm:*)",
+      "Bash(where node:*)",
+      "Bash(pnpm install:*)",
+      "Bash(pnpm sync-env:*)",
+      "Bash(nvm --version)",
+      "Bash(pnpm --version)",
+      "Bash(docker compose:*)",
+      "Bash(pnpm dev:*)",
+      "Bash(docker ps:*)",
+      "Bash(docker port:*)",
+      "Bash(docker exec:*)",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:4090/)"
+    ]
+  }
+}
